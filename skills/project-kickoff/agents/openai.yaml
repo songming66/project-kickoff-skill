@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目启动与交付"
+  short_description: "把想法拆成可验收的需求、轻量架构和任务卡，跟踪开发与发布证据"
+  default_prompt: "用 $project-kickoff 梳理本项目的首版范围、三份核心文档和第一张可验收的任务卡。"
